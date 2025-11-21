@@ -1,0 +1,30 @@
+{
+  "threads_num": 1,
+  "document_root": "./public",
+  "load_config_file": true,
+  "log": {
+    "log_path": "./logs",
+    "logfile_base_name": "server",
+    "log_level": "DEBUG"
+  },
+  "listeners": [
+    { "address": "0.0.0.0", "port": 8080 }
+  ],
+  "db_clients": [
+    {
+      "name": "default",
+      "rdbms": "mysql",
+      "host": "127.0.0.1",
+      "port": 3306,
+      "dbname": "chaointertidal",
+      "user": "root",
+      "passwd": "114514",
+      "is_fast": false,
+      "client_encoding": "utf8mb4",
+      "number_of_connections": 1
+    }
+  ],
+  "app": {
+    "name": "chaointertidal"
+  }
+}
